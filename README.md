@@ -19,4 +19,6 @@ iOS приложение для спортивного клуба
 Проведено более 6000 тренировок
 Приложение выведено из эксплуатации в связи с завершением ограничительных мероприятий
 ### Демо
-<video src="demo.mp4" width="320" height="240" controls></video>
+<p align="center" width="100%">
+<video src="https://github.com/user-attachments/assets/563d36e5-1c92-49e6-aa88-c873a20ddf1d](https://github.com/Skeeze22/SportSouz/blob/main/demo.mp4" width="80%" controls></video>
+</p>
