@@ -1,0 +1,1540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="bSw-Ax-AHe">
+    <device id="retina6_5" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17126" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="System colors in document resources" minToolsVersion="11.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Bliss Pro.ttf">
+            <string>BlissPro</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <scene sceneID="rR9-NG-6wt">
+            <objects>
+                <viewController id="bSw-Ax-AHe" customClass="appContainerViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="SK0-ek-EHT">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <viewLayoutGuide key="safeArea" id="X7u-qI-vxd" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8yJ-xK-TuM" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-677" y="175" />
+        </scene>
+        <scene sceneID="eIo-om-9Yg">
+            <objects>
+                <viewController storyboardIdentifier="LoginScreen" modalPresentationStyle="fullScreen" id="135-eF-idR" customClass="mainScreenViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="say-jL-wCr" customClass="AuthContentView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3Xe-Si-bzH" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="718" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="1mw-wN-wF7" />
+                                    <constraint firstAttribute="width" constant="267" id="fwn-tq-y4Z" />
+                                </constraints>
+                                <connections>
+                                    <action selector="loginButton:" destination="135-eF-idR" eventType="touchUpInside" id="Qhk-yE-lxF" />
+                                </connections>
+                                <state key="normal" title="Вход" />
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Ap4-2e-hCp">
+                                <rect key="frame" x="56" y="58" width="302" height="302.66666666666669" />
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="43" translatesAutoresizingMaskIntoConstraints="NO" id="UtD-bB-N9x">
+                                        <rect key="frame" x="0.0" y="0.0" width="302" height="302.66666666666669" />
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image 1" translatesAutoresizingMaskIntoConstraints="NO" id="Kf4-wp-JXr">
+                                                <rect key="frame" x="0.0" y="0.0" width="302" height="221" />
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Движение к Здоровью" textAlignment="center" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="O9U-dq-jsD" adjustsFontForContentSizeCategory="YES">
+                                                <rect key="frame" x="0.0" y="264" width="302" height="38.666666666666686" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="tkh-ho-bdt" />
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="O9U-dq-jsD" firstAttribute="leading" secondItem="UtD-bB-N9x" secondAttribute="leading" id="4vj-z3-Xeb" />
+                                            <constraint firstItem="Kf4-wp-JXr" firstAttribute="centerX" secondItem="UtD-bB-N9x" secondAttribute="centerX" id="TmI-67-tGt" />
+                                            <constraint firstItem="O9U-dq-jsD" firstAttribute="top" secondItem="Kf4-wp-JXr" secondAttribute="bottom" constant="43" id="bmW-Bk-d0R" />
+                                            <constraint firstItem="O9U-dq-jsD" firstAttribute="top" secondItem="UtD-bB-N9x" secondAttribute="top" constant="264" id="g5v-yl-q4G" />
+                                            <constraint firstItem="Kf4-wp-JXr" firstAttribute="top" secondItem="UtD-bB-N9x" secondAttribute="top" id="iew-TN-9Yf" />
+                                            <constraint firstAttribute="trailing" secondItem="Kf4-wp-JXr" secondAttribute="trailing" id="ioR-7n-rYo" />
+                                            <constraint firstAttribute="trailing" secondItem="O9U-dq-jsD" secondAttribute="trailing" id="iz0-Zd-EVe" />
+                                            <constraint firstAttribute="bottom" secondItem="O9U-dq-jsD" secondAttribute="bottom" id="lLN-7U-efc" />
+                                            <constraint firstAttribute="bottom" secondItem="Kf4-wp-JXr" secondAttribute="bottom" constant="81.5" id="q8l-lD-BWV" />
+                                            <constraint firstItem="Kf4-wp-JXr" firstAttribute="leading" secondItem="UtD-bB-N9x" secondAttribute="leading" id="sBO-1Y-k6k" />
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="302.5" id="U97-aS-g5u" />
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="VL6-lj-Zxk" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="VL6-lj-Zxk" firstAttribute="bottom" secondItem="3Xe-Si-bzH" secondAttribute="bottom" constant="28" id="LsE-3D-HTU" />
+                            <constraint firstItem="3Xe-Si-bzH" firstAttribute="centerX" secondItem="VL6-lj-Zxk" secondAttribute="centerX" id="NJ7-UD-JnQ" />
+                            <constraint firstItem="Ap4-2e-hCp" firstAttribute="top" secondItem="VL6-lj-Zxk" secondAttribute="top" constant="58" id="UXt-yC-RZu" />
+                            <constraint firstItem="Ap4-2e-hCp" firstAttribute="leading" secondItem="VL6-lj-Zxk" secondAttribute="leading" constant="56" id="Voa-nv-xG5" />
+                            <constraint firstItem="VL6-lj-Zxk" firstAttribute="trailing" secondItem="Ap4-2e-hCp" secondAttribute="trailing" constant="56" id="XPc-Nj-bE0" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Z3q-QX-Ad1" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <segue destination="tlF-3r-chC" kind="presentation" identifier="enterPhone" id="Cas-kG-JNw" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HXH-Xi-5Jp" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="288" y="175" />
+        </scene>
+        <scene sceneID="lAu-pk-m99">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="tlF-3r-chC" customClass="enterTelephoneViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="PhoneScreen">
+                    <view key="view" contentMode="scaleToFill" id="v4o-rN-SpS" customClass="AuthContentView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="smallImage" translatesAutoresizingMaskIntoConstraints="NO" id="L1G-LY-E2i">
+                                <rect key="frame" x="115" y="111" width="184" height="102" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="184" id="5Kh-WT-ajn" />
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9lf-X2-uvM" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="718" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="qWK-XM-U0G" />
+                                    <constraint firstAttribute="width" constant="267" id="rFX-OB-3jk" />
+                                </constraints>
+                                <connections>
+                                    <action selector="enterButtonAction:" destination="tlF-3r-chC" eventType="touchUpInside" id="gcl-Gk-o7L" />
+                                </connections>
+                                <state key="normal" title="Далее" />
+                            </button>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kRS-nB-e6j">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem id="KVz-f3-kof">
+                                        <barButtonItem key="leftBarButtonItem" id="W5H-Mr-etD" title="Назад">
+                                            <connections>
+                                                <action selector="backButton:" destination="tlF-3r-chC" id="tAo-r6-3fU" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zf3-wo-s7S" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="182.66666666666666" y="61.999999999999993" width="49" height="27.666666666666664" />
+                                <fontDescription key="fontDescription" name="Avenir-Roman" family="Avenir" pointSize="20" />
+                                <color key="textColor" systemColor="systemRedColor" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <textField opaque="NO" contentMode="center" contentHorizontalAlignment="center" contentVerticalAlignment="center" placeholder="Номер телефона" adjustsFontSizeToFit="NO" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="qE5-Nx-jP8" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="255" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="IyH-iM-aRm" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" keyboardType="phonePad" returnKeyType="done" enablesReturnKeyAutomatically="YES" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="tel" />
+                            </textField>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="CG2-hi-Vnc" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="zf3-wo-s7S" firstAttribute="centerX" secondItem="kRS-nB-e6j" secondAttribute="centerX" id="5RM-zN-UNS" />
+                            <constraint firstItem="kRS-nB-e6j" firstAttribute="top" secondItem="CG2-hi-Vnc" secondAttribute="top" id="CLq-vW-hlX" />
+                            <constraint firstItem="qE5-Nx-jP8" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="9lf-X2-uvM" secondAttribute="trailing" id="Eh0-d5-lMl" />
+                            <constraint firstItem="9lf-X2-uvM" firstAttribute="centerX" secondItem="CG2-hi-Vnc" secondAttribute="centerX" id="Tgd-Mr-yyy" />
+                            <constraint firstItem="kRS-nB-e6j" firstAttribute="leading" secondItem="CG2-hi-Vnc" secondAttribute="leading" id="e9u-K4-p4N" />
+                            <constraint firstItem="qE5-Nx-jP8" firstAttribute="top" secondItem="L1G-LY-E2i" secondAttribute="bottom" constant="42" id="ggU-bJ-6IP" />
+                            <constraint firstItem="CG2-hi-Vnc" firstAttribute="bottom" secondItem="9lf-X2-uvM" secondAttribute="bottom" constant="28" id="mi3-vG-FXI" />
+                            <constraint firstItem="zf3-wo-s7S" firstAttribute="top" secondItem="kRS-nB-e6j" secondAttribute="bottom" constant="6" id="sXc-wo-WEr" />
+                            <constraint firstItem="kRS-nB-e6j" firstAttribute="trailing" secondItem="CG2-hi-Vnc" secondAttribute="trailing" id="vX8-GK-9zf" />
+                            <constraint firstItem="qE5-Nx-jP8" firstAttribute="leading" secondItem="9lf-X2-uvM" secondAttribute="leading" id="xw0-5n-RQf" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="O8N-Sn-3CK" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <outlet property="backButtonOutlet" destination="W5H-Mr-etD" id="RLr-7y-5zQ" />
+                        <outlet property="enterButton" destination="9lf-X2-uvM" id="WWS-X7-hxP" />
+                        <outlet property="enterTelephoneTextField" destination="qE5-Nx-jP8" id="zFG-0D-ddZ" />
+                        <outlet property="warningLabel" destination="zf3-wo-s7S" id="RGO-Uz-CwK" />
+                        <segue destination="Ha1-zA-0gR" kind="presentation" identifier="verifyPhone" id="ypb-TL-2Xc" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="J61-fd-7h2" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1209" y="175" />
+        </scene>
+        <scene sceneID="MA3-MH-rYA">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="Ha1-zA-0gR" customClass="enterCodeViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="CodeScreen">
+                    <view key="view" contentMode="scaleToFill" id="7wJ-Zk-Ggt" customClass="AuthContentView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="smallImage" translatesAutoresizingMaskIntoConstraints="NO" id="8oX-v6-TAj">
+                                <rect key="frame" x="115" y="111" width="184" height="102" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="184" id="7fU-0C-636" />
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wHz-Hz-hOa" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="718" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="267" id="12u-Sy-Dil" />
+                                    <constraint firstAttribute="height" constant="62" id="B9F-5f-LUP" />
+                                </constraints>
+                                <connections>
+                                    <action selector="enterButtonAction:" destination="Ha1-zA-0gR" eventType="touchUpInside" id="uze-rd-Tug" />
+                                </connections>
+                                <state key="normal" title="Далее" />
+                            </button>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Mmm-wV-EvE">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem id="ry1-S0-5yT">
+                                        <barButtonItem key="leftBarButtonItem" id="Oqv-Rq-aup" title="Назад">
+                                            <connections>
+                                                <action selector="backButton:" destination="Ha1-zA-0gR" id="jLp-SB-hQh" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Код из смс" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="n4K-IA-5cA" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="255" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="aeg-HC-qhQ" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" keyboardType="numberPad" returnKeyType="done" enablesReturnKeyAutomatically="YES" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="one-time-code" />
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lKt-zz-3FW" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="182.66666666666666" y="54.999999999999993" width="49" height="27.666666666666664" />
+                                <fontDescription key="fontDescription" name="Avenir-Roman" family="Avenir" pointSize="20" />
+                                <color key="textColor" systemColor="systemRedColor" />
+                                <nil key="highlightedColor" />
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dbJ-TC-9gf" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="n4K-IA-5cA" firstAttribute="top" secondItem="8oX-v6-TAj" secondAttribute="bottom" constant="42" id="Cf1-Lz-yHf" />
+                            <constraint firstItem="n4K-IA-5cA" firstAttribute="leading" secondItem="wHz-Hz-hOa" secondAttribute="leading" id="DG7-4i-xhc" />
+                            <constraint firstItem="lKt-zz-3FW" firstAttribute="top" secondItem="Mmm-wV-EvE" secondAttribute="bottom" constant="-1" id="KFj-uv-CMW" />
+                            <constraint firstItem="lKt-zz-3FW" firstAttribute="centerX" secondItem="Mmm-wV-EvE" secondAttribute="centerX" id="Owj-5H-JUN" />
+                            <constraint firstItem="Mmm-wV-EvE" firstAttribute="trailing" secondItem="dbJ-TC-9gf" secondAttribute="trailing" id="U1f-VK-TTn" />
+                            <constraint firstItem="wHz-Hz-hOa" firstAttribute="centerX" secondItem="dbJ-TC-9gf" secondAttribute="centerX" id="bq0-6h-Bt9" />
+                            <constraint firstItem="Mmm-wV-EvE" firstAttribute="top" secondItem="dbJ-TC-9gf" secondAttribute="top" id="kYd-ll-0v5" />
+                            <constraint firstItem="Mmm-wV-EvE" firstAttribute="leading" secondItem="dbJ-TC-9gf" secondAttribute="leading" id="sIK-0S-rvG" />
+                            <constraint firstItem="dbJ-TC-9gf" firstAttribute="bottom" secondItem="wHz-Hz-hOa" secondAttribute="bottom" constant="28" id="yPg-QK-6oP" />
+                            <constraint firstItem="n4K-IA-5cA" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="wHz-Hz-hOa" secondAttribute="trailing" id="zei-j5-PZu" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="nGJ-YV-HR0" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <outlet property="backButtonOutlet" destination="Oqv-Rq-aup" id="2Wn-Zn-8qw" />
+                        <outlet property="codeTextField" destination="n4K-IA-5cA" id="0k9-2L-rUZ" />
+                        <outlet property="enterButtonOutlet" destination="wHz-Hz-hOa" id="3OF-rE-L0N" />
+                        <outlet property="warningLabel" destination="lKt-zz-3FW" id="SYG-n4-8Es" />
+                        <segue destination="9qI-gY-8OR" kind="presentation" identifier="completeRegistration" id="L4G-TD-o1R" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z5H-Kb-coh" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2067" y="175" />
+        </scene>
+        <scene sceneID="4pC-CX-eFu">
+            <objects>
+                <viewController storyboardIdentifier="RegistrationScreen" modalPresentationStyle="fullScreen" id="9qI-gY-8OR" customClass="ProfileFormViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="yNK-JZ-Mh6" customClass="ProfileFormView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="ФИО" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="una-RE-fOZ" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="65" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="zwi-Yx-z8o" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="name" />
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EYp-IE-tHh" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="718" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="9my-kz-RGZ" />
+                                    <constraint firstAttribute="width" constant="267" id="UfG-vN-WFR" />
+                                </constraints>
+                                <connections>
+                                    <action selector="registerButtonAction:" destination="9qI-gY-8OR" eventType="touchUpInside" id="l9H-9m-q8J" />
+                                </connections>
+                                <state key="normal" title="Зарегистрироваться" />
+                            </button>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5ZD-Nj-cFg">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Регистрация" id="Com-8G-cYd">
+                                        <barButtonItem key="leftBarButtonItem" id="9An-mM-u50" title="Назад">
+                                            <connections>
+                                                <action selector="backButton:" destination="9qI-gY-8OR" id="dTT-d3-Nft" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Дата рождения" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="8ej-6l-5nN" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="134" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Gno-Gk-oWr" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="E-mail" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="sD9-bw-Lih" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="203" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="mQ5-4g-k8O" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="email" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Мое здоровье" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="yHa-b9-WTb" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="272" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="fpp-mR-A9T" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" />
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NH6-n0-E3V" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="182.66666666666666" y="55.999999999999993" width="49" height="27.666666666666664" />
+                                <fontDescription key="fontDescription" name="Avenir-Roman" family="Avenir" pointSize="20" />
+                                <color key="textColor" systemColor="systemRedColor" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kPo-dP-vxD" customClass="Checkbox" customModule="ZdravSouz" customModuleProvider="target">
+                                <rect key="frame" x="164.33333333333334" y="341" width="30" height="30" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="rAF-QF-Hze" />
+                                    <constraint firstAttribute="width" constant="30" id="tPm-LV-g4U" />
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xfB-Qp-qnJ" customClass="Checkbox" customModule="ZdravSouz" customModuleProvider="target">
+                                <rect key="frame" x="310.66666666666669" y="341" width="30" height="30" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="30" id="5cC-rU-RJ0" />
+                                    <constraint firstAttribute="height" constant="30" id="8oD-mb-hol" />
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="JhI-c8-Ld5" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="sD9-bw-Lih" firstAttribute="top" secondItem="8ej-6l-5nN" secondAttribute="bottom" constant="15" id="3LA-jU-zwK" />
+                            <constraint firstItem="NH6-n0-E3V" firstAttribute="top" secondItem="5ZD-Nj-cFg" secondAttribute="bottom" id="6r4-Fe-2d2" />
+                            <constraint firstItem="una-RE-fOZ" firstAttribute="leading" secondItem="EYp-IE-tHh" secondAttribute="leading" id="9m3-g0-3Xf" />
+                            <constraint firstItem="yHa-b9-WTb" firstAttribute="trailing" secondItem="EYp-IE-tHh" secondAttribute="trailing" id="9pB-cF-1Do" />
+                            <constraint firstItem="EYp-IE-tHh" firstAttribute="centerX" secondItem="JhI-c8-Ld5" secondAttribute="centerX" id="Dmx-Mg-hcQ" />
+                            <constraint firstItem="xfB-Qp-qnJ" firstAttribute="trailing" secondItem="EYp-IE-tHh" secondAttribute="trailing" id="JyI-FB-IFU" />
+                            <constraint firstItem="5ZD-Nj-cFg" firstAttribute="leading" secondItem="JhI-c8-Ld5" secondAttribute="leading" id="LuI-Fz-CNT" />
+                            <constraint firstItem="sD9-bw-Lih" firstAttribute="leading" secondItem="EYp-IE-tHh" secondAttribute="leading" id="NLq-cS-bZj" />
+                            <constraint firstItem="8ej-6l-5nN" firstAttribute="leading" secondItem="EYp-IE-tHh" secondAttribute="leading" id="Ntc-nw-dj8" />
+                            <constraint firstItem="JhI-c8-Ld5" firstAttribute="bottom" secondItem="EYp-IE-tHh" secondAttribute="bottom" constant="28" id="SAd-Ww-Ahv" />
+                            <constraint firstItem="sD9-bw-Lih" firstAttribute="trailing" secondItem="EYp-IE-tHh" secondAttribute="trailing" id="SlB-1S-WTQ" />
+                            <constraint firstItem="yHa-b9-WTb" firstAttribute="leading" secondItem="EYp-IE-tHh" secondAttribute="leading" id="WUb-U0-5lZ" />
+                            <constraint firstItem="8ej-6l-5nN" firstAttribute="top" secondItem="una-RE-fOZ" secondAttribute="bottom" constant="15" id="YqC-TN-crh" />
+                            <constraint firstItem="5ZD-Nj-cFg" firstAttribute="trailing" secondItem="JhI-c8-Ld5" secondAttribute="trailing" id="cjp-l1-5se" />
+                            <constraint firstItem="NH6-n0-E3V" firstAttribute="centerX" secondItem="5ZD-Nj-cFg" secondAttribute="centerX" id="jUi-Ea-yoG" />
+                            <constraint firstItem="8ej-6l-5nN" firstAttribute="trailing" secondItem="EYp-IE-tHh" secondAttribute="trailing" id="obV-1d-TRy" />
+                            <constraint firstItem="5ZD-Nj-cFg" firstAttribute="top" secondItem="JhI-c8-Ld5" secondAttribute="top" id="oiP-VT-bYF" />
+                            <constraint firstItem="yHa-b9-WTb" firstAttribute="top" secondItem="sD9-bw-Lih" secondAttribute="bottom" constant="15" id="pYO-md-zIj" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="ZWm-Lh-tBD" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <outlet property="backButtonOutlet" destination="9An-mM-u50" id="BeR-l9-KLA" />
+                        <outlet property="dateTextField" destination="8ej-6l-5nN" id="Ota-Ik-ZlU" />
+                        <outlet property="emailTextField" destination="sD9-bw-Lih" id="UzS-K1-PwT" />
+                        <outlet property="heathTextField" destination="yHa-b9-WTb" id="KIq-RN-AJc" />
+                        <outlet property="lastNameTextField" destination="una-RE-fOZ" id="Bek-sc-Psq" />
+                        <outlet property="muschina" destination="kPo-dP-vxD" id="oTH-Hv-hiJ" />
+                        <outlet property="registerButtonOutlet" destination="EYp-IE-tHh" id="CGi-rT-Vux" />
+                        <outlet property="warningLabel" destination="NH6-n0-E3V" id="Kuo-Ue-Owe" />
+                        <outlet property="zhenshina" destination="xfB-Qp-qnJ" id="aef-V8-3X4" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vmj-Jn-zs0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2989.8550724637685" y="174.77678571428569" />
+        </scene>
+        <scene sceneID="QJa-J9-NzX">
+            <objects>
+                <viewController title="Тренировки" id="agZ-en-3Nh" customClass="currentDayViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ov5-UV-d8p">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="759" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="F8Y-xS-XfB">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Список тренировок" id="5Ls-fc-4Qq">
+                                        <barButtonItem key="leftBarButtonItem" title="Назад" id="1Jp-7w-oun">
+                                            <connections>
+                                                <action selector="backButton:" destination="agZ-en-3Nh" id="1aQ-8x-ob7" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1FG-Mm-YaI">
+                                <rect key="frame" x="0.0" y="56" width="414" height="703" />
+                                <connections>
+                                    <segue destination="bOq-st-8IC" kind="embed" id="g7F-sn-G1S" />
+                                </connections>
+                            </containerView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="2ED-F0-h10" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="F8Y-xS-XfB" firstAttribute="top" secondItem="2ED-F0-h10" secondAttribute="top" id="0Mh-yD-PvC" />
+                            <constraint firstItem="1FG-Mm-YaI" firstAttribute="top" secondItem="F8Y-xS-XfB" secondAttribute="bottom" id="0Tq-WM-ehA" />
+                            <constraint firstItem="1FG-Mm-YaI" firstAttribute="trailing" secondItem="2ED-F0-h10" secondAttribute="trailing" id="7qf-JG-qHI" />
+                            <constraint firstItem="F8Y-xS-XfB" firstAttribute="leading" secondItem="2ED-F0-h10" secondAttribute="leading" id="8P9-89-Qyr" />
+                            <constraint firstItem="2ED-F0-h10" firstAttribute="trailing" secondItem="F8Y-xS-XfB" secondAttribute="trailing" id="V00-Lg-QhE" />
+                            <constraint firstItem="1FG-Mm-YaI" firstAttribute="bottom" secondItem="2ED-F0-h10" secondAttribute="bottom" id="sG1-17-6lv" />
+                            <constraint firstItem="1FG-Mm-YaI" firstAttribute="leading" secondItem="2ED-F0-h10" secondAttribute="leading" id="xEP-UQ-oVf" />
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Тренировки" image="Тренировки" selectedImage="Тренировки" id="YVi-on-u1K" />
+                    <connections>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Djp-CC-Co8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="4902.898550724638" y="1105.5803571428571" />
+        </scene>
+        <scene sceneID="NcJ-sZ-f7c">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="nrI-vq-PdW" customClass="profileViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zEq-Gr-XQ0" customClass="ProfileContentView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="759" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MHA-av-ToJ">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Личный кабинет" id="JWc-0V-uYz">
+                                        </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image 1" translatesAutoresizingMaskIntoConstraints="NO" id="Lhk-NB-AwM">
+                                <rect key="frame" x="326" y="81" width="63" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="63" id="KIK-H4-eXR" />
+                                    <constraint firstAttribute="height" constant="62" id="gGo-SZ-4bE" />
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Uix-Ox-zqe">
+                                <rect key="frame" x="100" y="535" width="50" height="50" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="50" id="7Ii-pD-BFc" />
+                                    <constraint firstAttribute="height" constant="50" id="ya7-yo-aTA" />
+                                </constraints>
+                                <state key="normal" image="VK" />
+                                <connections>
+                                    <action selector="vkButton:" destination="nrI-vq-PdW" eventType="touchUpInside" id="za8-zR-MQ7" />
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="56c-pS-NUI">
+                                <rect key="frame" x="264" y="535" width="50" height="50" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="50" id="Jer-WJ-DNa" />
+                                    <constraint firstAttribute="height" constant="50" id="g4x-wB-1CY" />
+                                </constraints>
+                                <state key="normal" image="INST" />
+                                <connections>
+                                    <action selector="instButton:" destination="nrI-vq-PdW" eventType="touchUpInside" id="gP7-gF-ZiZ" />
+                                </connections>
+                            </button>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="Noj-ob-N7J">
+                                <rect key="frame" x="182" y="354.66666666666669" width="50" height="50" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="50" id="Qxr-zV-QT1" />
+                                    <constraint firstAttribute="height" constant="50" id="jmo-5L-pjo" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Иванов Иван Иванович" lineBreakMode="clip" numberOfLines="0" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="QjC-To-EU9" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="40" y="113" width="260" height="46" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="hBB-MU-MV3" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Дата рождения:" lineBreakMode="clip" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="8rN-18-lJd" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="40" y="167" width="349" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="UZa-bJ-jeZ" />
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="76.5" id="y4f-x1-DKK" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Тел:" lineBreakMode="clip" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="4hd-ry-BQ1" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="40" y="209" width="349" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="8z9-D5-EX4" />
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="76.5" id="gRB-w0-qYm" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="e-mail:" lineBreakMode="clip" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="fzE-Nq-l6r" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="40" y="251" width="349" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="76.5" id="rrH-bg-qcf" />
+                                    <constraint firstAttribute="height" constant="30" id="zlq-4Z-QHz" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Пол:" lineBreakMode="clip" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="rDi-Ju-z9W" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="40" y="293" width="349" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="76.5" id="ou1-A0-Sis" />
+                                    <constraint firstAttribute="height" constant="30" id="tgF-LG-gCS" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LgU-eG-3Wo" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="677" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="jPq-fZ-zbH" />
+                                    <constraint firstAttribute="width" constant="267" id="wna-Ud-tPI" />
+                                </constraints>
+                                <connections>
+                                    <action selector="exitProfileAction:" destination="nrI-vq-PdW" eventType="touchUpInside" id="DHm-FE-6bs" />
+                                </connections>
+                                <state key="normal" title="Выход" />
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="A7n-Z2-epY" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="607" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="267" id="733-5M-vTm" />
+                                    <constraint firstAttribute="height" constant="62" id="o9l-t9-c3g" />
+                                </constraints>
+                                <connections>
+                                    <action selector="editProfileButtonAction:" destination="nrI-vq-PdW" eventType="touchUpInside" id="Jlf-xM-UBn" />
+                                </connections>
+                                <state key="normal" title="Редактировать" />
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kbA-UL-EEC">
+                                <rect key="frame" x="182" y="535" width="50" height="50" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="50" id="HMK-zx-pKm" />
+                                    <constraint firstAttribute="height" constant="50" id="hSM-uc-ECl" />
+                                </constraints>
+                                <state key="normal" image="radio" />
+                                <connections>
+                                    <action selector="radioButtonAction:" destination="nrI-vq-PdW" eventType="touchUpInside" id="df9-4n-32n" />
+                                    <action selector="vkButton:" destination="nrI-vq-PdW" eventType="touchUpInside" id="qhs-Va-BUM" />
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="msF-Z6-J2P" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="QjC-To-EU9" firstAttribute="top" secondItem="msF-Z6-J2P" secondAttribute="top" constant="113" id="1B0-tb-QYI" />
+                            <constraint firstItem="kbA-UL-EEC" firstAttribute="leading" secondItem="Uix-Ox-zqe" secondAttribute="trailing" constant="32" id="1hO-oY-aNt" />
+                            <constraint firstItem="msF-Z6-J2P" firstAttribute="trailing" secondItem="MHA-av-ToJ" secondAttribute="trailing" id="87W-Ns-Fap" />
+                            <constraint firstItem="4hd-ry-BQ1" firstAttribute="trailing" secondItem="8rN-18-lJd" secondAttribute="trailing" id="FX2-5p-S14" />
+                            <constraint firstItem="56c-pS-NUI" firstAttribute="leading" secondItem="kbA-UL-EEC" secondAttribute="trailing" constant="32" id="GBd-LF-8f6" />
+                            <constraint firstItem="A7n-Z2-epY" firstAttribute="top" secondItem="56c-pS-NUI" secondAttribute="bottom" constant="22" id="GRO-kE-1RG" />
+                            <constraint firstItem="fzE-Nq-l6r" firstAttribute="trailing" secondItem="4hd-ry-BQ1" secondAttribute="trailing" id="LGe-oK-b7O" />
+                            <constraint firstItem="rDi-Ju-z9W" firstAttribute="leading" secondItem="fzE-Nq-l6r" secondAttribute="leading" id="LVj-Wh-xZH" />
+                            <constraint firstItem="Lhk-NB-AwM" firstAttribute="leading" secondItem="QjC-To-EU9" secondAttribute="trailing" constant="26" id="UFU-7o-4lt" />
+                            <constraint firstItem="MHA-av-ToJ" firstAttribute="leading" secondItem="msF-Z6-J2P" secondAttribute="leading" id="Wna-OU-rhN" />
+                            <constraint firstItem="rDi-Ju-z9W" firstAttribute="top" secondItem="fzE-Nq-l6r" secondAttribute="bottom" constant="12" id="YGk-ih-SfX" />
+                            <constraint firstItem="QjC-To-EU9" firstAttribute="leading" secondItem="msF-Z6-J2P" secondAttribute="leading" constant="40" id="dgd-jp-MEo" />
+                            <constraint firstItem="Noj-ob-N7J" firstAttribute="centerY" secondItem="msF-Z6-J2P" secondAttribute="centerY" id="jUs-PF-sFv" />
+                            <constraint firstItem="LgU-eG-3Wo" firstAttribute="top" secondItem="A7n-Z2-epY" secondAttribute="bottom" constant="8" id="jmo-g8-efK" />
+                            <constraint firstItem="A7n-Z2-epY" firstAttribute="top" secondItem="kbA-UL-EEC" secondAttribute="bottom" constant="22" id="l5M-ZV-hDR" />
+                            <constraint firstItem="kbA-UL-EEC" firstAttribute="centerX" secondItem="msF-Z6-J2P" secondAttribute="centerX" id="m6m-7D-Uut" />
+                            <constraint firstItem="rDi-Ju-z9W" firstAttribute="trailing" secondItem="fzE-Nq-l6r" secondAttribute="trailing" id="q7I-cq-Unb" />
+                            <constraint firstItem="Noj-ob-N7J" firstAttribute="centerX" secondItem="msF-Z6-J2P" secondAttribute="centerX" id="qN7-Qb-HvA" />
+                            <constraint firstItem="4hd-ry-BQ1" firstAttribute="top" secondItem="8rN-18-lJd" secondAttribute="bottom" constant="12" id="qvx-bA-mhi" />
+                            <constraint firstItem="fzE-Nq-l6r" firstAttribute="top" secondItem="4hd-ry-BQ1" secondAttribute="bottom" constant="12" id="rCe-5U-bw6" />
+                            <constraint firstItem="MHA-av-ToJ" firstAttribute="top" secondItem="msF-Z6-J2P" secondAttribute="top" id="rpD-Zo-T9D" />
+                            <constraint firstItem="Lhk-NB-AwM" firstAttribute="top" secondItem="msF-Z6-J2P" secondAttribute="top" constant="81" id="rt8-cL-ocf" />
+                            <constraint firstItem="8rN-18-lJd" firstAttribute="trailing" secondItem="Lhk-NB-AwM" secondAttribute="trailing" id="t6M-8a-BoH" />
+                            <constraint firstItem="msF-Z6-J2P" firstAttribute="trailing" secondItem="Lhk-NB-AwM" secondAttribute="trailing" constant="25" id="uXx-UY-krm" />
+                            <constraint firstItem="fzE-Nq-l6r" firstAttribute="leading" secondItem="4hd-ry-BQ1" secondAttribute="leading" id="v7B-qf-9ym" />
+                            <constraint firstItem="LgU-eG-3Wo" firstAttribute="centerX" secondItem="msF-Z6-J2P" secondAttribute="centerX" id="vAr-ac-vTA" />
+                            <constraint firstItem="A7n-Z2-epY" firstAttribute="top" secondItem="Uix-Ox-zqe" secondAttribute="bottom" constant="22" id="wMM-Gy-UXX" />
+                            <constraint firstItem="A7n-Z2-epY" firstAttribute="centerX" secondItem="msF-Z6-J2P" secondAttribute="centerX" id="wSw-KN-ub0" />
+                            <constraint firstItem="msF-Z6-J2P" firstAttribute="bottom" secondItem="LgU-eG-3Wo" secondAttribute="bottom" constant="20" id="wTm-JV-yAI" />
+                            <constraint firstItem="4hd-ry-BQ1" firstAttribute="leading" secondItem="8rN-18-lJd" secondAttribute="leading" id="wlE-dD-Kpv" />
+                            <constraint firstItem="8rN-18-lJd" firstAttribute="top" secondItem="QjC-To-EU9" secondAttribute="bottom" constant="8" id="xG7-mX-fFP" />
+                            <constraint firstItem="8rN-18-lJd" firstAttribute="leading" secondItem="QjC-To-EU9" secondAttribute="leading" id="xkH-rT-wo0" />
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Кабинет" image="Профиль" selectedImage="Профиль" id="dvB-zB-uoo" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <outlet property="activityIndicator" destination="Noj-ob-N7J" id="4jM-Pz-fl5" />
+                        <outlet property="dateLabel" destination="8rN-18-lJd" id="3I2-5E-E7e" />
+                        <outlet property="emailLabel" destination="fzE-Nq-l6r" id="uxN-9W-Ynw" />
+                        <outlet property="fioLabel" destination="QjC-To-EU9" id="Krh-BF-kCB" />
+                        <outlet property="genderLabel" destination="rDi-Ju-z9W" id="sXN-m0-73J" />
+                        <outlet property="instButton" destination="56c-pS-NUI" id="uHu-DG-0Wd" />
+                        <outlet property="radioButton" destination="kbA-UL-EEC" id="anI-e9-fE8" />
+                        <outlet property="telLabel" destination="4hd-ry-BQ1" id="JUv-4O-ni5" />
+                        <outlet property="vkButton" destination="Uix-Ox-zqe" id="Nmf-Uy-XZQ" />
+                        <segue destination="aCR-up-rbW" kind="presentation" identifier="editProfile" id="pYU-Lg-kD6" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hsh-lT-nbW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2989.8550724637685" y="1105.5803571428571" />
+        </scene>
+        <scene sceneID="yyt-jL-0Nk">
+            <objects>
+                <tabBarController storyboardIdentifier="Workspace" modalPresentationStyle="fullScreen" id="Thu-sC-MQ3" customClass="TabBarrViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="0Ev-N6-Bu0" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" translucent="NO" id="6jq-5y-05U">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="49" />
+                        <autoresizingMask key="autoresizingMask" />
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                        <color key="selectedImageTintColor" systemColor="systemPinkColor" />
+                    </tabBar>
+                    <connections>
+                        <segue destination="nrI-vq-PdW" kind="relationship" relationship="viewControllers" destinationCreationSelector="0" id="i2F-Bv-9a6" />
+                        <segue destination="agZ-en-3Nh" kind="relationship" relationship="viewControllers" destinationCreationSelector="1" id="xIE-5B-BgZ" />
+                        <segue destination="cUx-iS-N5b" kind="relationship" relationship="viewControllers" destinationCreationSelector="2" id="tjE-3W-OcR" />
+                        <segue destination="sH9-RK-rZq" kind="relationship" relationship="viewControllers" destinationCreationSelector="3" id="89y-0m-QFb" />
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="WCh-yA-MZ9" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="3884" y="175" />
+        </scene>
+        <scene sceneID="Nkd-2f-7Hz">
+            <objects>
+                <viewController id="sH9-RK-rZq" sceneMemberID="viewController" customClass="AppViewController" customModule="ZdravSouz" customModuleProvider="target">
+                    <view key="view" contentMode="scaleToFill" id="aUJ-Ip-jGi" customClass="AuthContentView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="759" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qGZ-ow-IHW">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="185.33333333333334" />
+                                <items>
+                                    <navigationItem title="Абонемент" id="ICH-CC-zks">
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="pFV-Hi-ftv">
+                                <rect key="frame" x="96" y="228.33333333333334" width="222" height="302.33333333333326" />
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="43" translatesAutoresizingMaskIntoConstraints="NO" id="ssL-P9-vsh">
+                                        <rect key="frame" x="0.0" y="0.0" width="222" height="302.33333333333331" />
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image 1" translatesAutoresizingMaskIntoConstraints="NO" id="bNa-ov-o3f">
+                                                <rect key="frame" x="0.0" y="0.0" width="222" height="221" />
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="В разработке..." textAlignment="center" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="zBu-RR-O5z" adjustsFontForContentSizeCategory="YES">
+                                                <rect key="frame" x="0.0" y="264" width="222" height="38.333333333333314" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="9U3-8z-nTQ" />
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="25" />
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="zBu-RR-O5z" secondAttribute="bottom" id="5ZW-8o-H2x" />
+                                            <constraint firstItem="bNa-ov-o3f" firstAttribute="centerX" secondItem="ssL-P9-vsh" secondAttribute="centerX" id="JIz-cy-j6o" />
+                                            <constraint firstAttribute="trailing" secondItem="zBu-RR-O5z" secondAttribute="trailing" id="Lmc-QP-xv7" />
+                                            <constraint firstItem="zBu-RR-O5z" firstAttribute="leading" secondItem="ssL-P9-vsh" secondAttribute="leading" id="T91-qu-ZLp" />
+                                            <constraint firstItem="bNa-ov-o3f" firstAttribute="top" secondItem="ssL-P9-vsh" secondAttribute="top" id="WXk-uS-kLp" />
+                                            <constraint firstAttribute="trailing" secondItem="bNa-ov-o3f" secondAttribute="trailing" id="bEi-7X-DaW" />
+                                            <constraint firstItem="bNa-ov-o3f" firstAttribute="leading" secondItem="ssL-P9-vsh" secondAttribute="leading" id="bZ3-qy-a2t" />
+                                            <constraint firstAttribute="bottom" secondItem="bNa-ov-o3f" secondAttribute="bottom" constant="81.5" id="kcw-Im-yyB" />
+                                            <constraint firstItem="zBu-RR-O5z" firstAttribute="top" secondItem="ssL-P9-vsh" secondAttribute="top" constant="264" id="slo-gU-DOs" />
+                                            <constraint firstItem="zBu-RR-O5z" firstAttribute="top" secondItem="bNa-ov-o3f" secondAttribute="bottom" constant="43" id="wnK-KM-PfM" />
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="zwQ-ky-PnK" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="qGZ-ow-IHW" firstAttribute="top" secondItem="zwQ-ky-PnK" secondAttribute="top" id="5pE-HZ-teR" />
+                            <constraint firstItem="bNa-ov-o3f" firstAttribute="centerX" secondItem="zwQ-ky-PnK" secondAttribute="centerX" id="LZA-q9-Pnl" />
+                            <constraint firstItem="qGZ-ow-IHW" firstAttribute="leading" secondItem="zwQ-ky-PnK" secondAttribute="leading" id="WvC-Gv-VUS" />
+                            <constraint firstItem="pFV-Hi-ftv" firstAttribute="centerX" secondItem="zwQ-ky-PnK" secondAttribute="centerX" id="Zkx-wf-usU" />
+                            <constraint firstItem="zwQ-ky-PnK" firstAttribute="trailing" secondItem="qGZ-ow-IHW" secondAttribute="trailing" id="nAE-dT-eFd" />
+                            <constraint firstItem="pFV-Hi-ftv" firstAttribute="centerY" secondItem="zwQ-ky-PnK" secondAttribute="centerY" id="uAu-0u-J2u" />
+                            <constraint firstItem="bNa-ov-o3f" firstAttribute="top" secondItem="qGZ-ow-IHW" secondAttribute="bottom" constant="43" id="wmS-bT-8Mv" />
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Абонемент" image="Кабинет" id="e1J-Z7-Gb8">
+                        <color key="badgeColor" systemColor="systemRedColor" />
+                    </tabBarItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="i3M-r0-kUF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="4904" y="-726" />
+        </scene>
+        <scene sceneID="men-ug-ayM">
+            <objects>
+                <viewController id="cUx-iS-N5b" customClass="calendarViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="W5S-DF-uoo">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="759" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iVs-nW-wfc">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Календарь" id="Wgf-md-qBz">
+                                        <barButtonItem key="rightBarButtonItem" id="0xp-9Q-SmL" systemItem="refresh">
+                                            <connections>
+                                                <action selector="refresherAction:" destination="cUx-iS-N5b" id="EKq-Q6-ZaQ" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="j41-17-CnR" customClass="VAMonthHeaderView" customModule="ZdravSouz">
+                                <rect key="frame" x="0.0" y="173" width="414" height="51" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="51" id="Oj9-KJ-t2g" />
+                                    <constraint firstAttribute="height" constant="51" id="xOS-DO-5ab" />
+                                </constraints>
+                            </view>
+                            <view clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="dgc-Ew-J6v" customClass="CardView" customModule="ZdravSouz" customModuleProvider="target">
+                                <rect key="frame" x="20" y="72" width="374" height="93" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="93" id="ZUv-D6-mdJ" />
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Qqu-n0-gb0" customClass="VAWeekDaysView" customModule="ZdravSouz">
+                                <rect key="frame" x="20" y="232" width="374" height="34" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="374" id="FbZ-7J-NVX" />
+                                    <constraint firstAttribute="height" constant="34" id="yIp-PH-I1D" />
+                                </constraints>
+                            </view>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="fWt-lj-ECi">
+                                <rect key="frame" x="197" y="102" width="20" height="20" />
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="jvx-yU-TnC">
+                                <rect key="frame" x="197" y="369.66666666666669" width="20" height="20" />
+                            </activityIndicatorView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="O34-qF-nw5" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="207" y="97" width="0.0" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="He3-RQ-EAj" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="19" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Qsa-4Q-cOP" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="Qqu-n0-gb0" firstAttribute="leading" secondItem="Qsa-4Q-cOP" secondAttribute="leading" constant="20" id="2d4-a0-iy1" />
+                            <constraint firstItem="jvx-yU-TnC" firstAttribute="centerY" secondItem="Qsa-4Q-cOP" secondAttribute="centerY" id="9uf-0g-dBh" />
+                            <constraint firstItem="fWt-lj-ECi" firstAttribute="top" secondItem="Qsa-4Q-cOP" secondAttribute="top" constant="102" id="AXz-td-bcm" />
+                            <constraint firstItem="Qsa-4Q-cOP" firstAttribute="trailing" secondItem="Qqu-n0-gb0" secondAttribute="trailing" constant="20" id="Ab2-6P-zrD" />
+                            <constraint firstItem="dgc-Ew-J6v" firstAttribute="top" secondItem="Qsa-4Q-cOP" secondAttribute="top" constant="72" id="Ecj-hw-bFh" />
+                            <constraint firstItem="j41-17-CnR" firstAttribute="top" secondItem="dgc-Ew-J6v" secondAttribute="bottom" constant="8" id="HiS-FM-EHZ" />
+                            <constraint firstItem="O34-qF-nw5" firstAttribute="centerX" secondItem="dgc-Ew-J6v" secondAttribute="centerX" id="JrE-FO-fwj" />
+                            <constraint firstItem="O34-qF-nw5" firstAttribute="top" secondItem="Qsa-4Q-cOP" secondAttribute="top" constant="97" id="Mbu-b8-Qws" />
+                            <constraint firstItem="j41-17-CnR" firstAttribute="leading" secondItem="Qsa-4Q-cOP" secondAttribute="leading" id="ND5-Pe-LC8" />
+                            <constraint firstItem="iVs-nW-wfc" firstAttribute="leading" secondItem="Qsa-4Q-cOP" secondAttribute="leading" id="OMa-gN-Y0K" />
+                            <constraint firstItem="fWt-lj-ECi" firstAttribute="centerX" secondItem="dgc-Ew-J6v" secondAttribute="centerX" id="Psr-vo-3ZH" />
+                            <constraint firstItem="dgc-Ew-J6v" firstAttribute="leading" secondItem="Qsa-4Q-cOP" secondAttribute="leading" constant="20" id="Rcp-fE-Uxv" />
+                            <constraint firstItem="iVs-nW-wfc" firstAttribute="top" secondItem="Qsa-4Q-cOP" secondAttribute="top" id="Svn-0n-ABA" />
+                            <constraint firstItem="Qsa-4Q-cOP" firstAttribute="trailing" secondItem="iVs-nW-wfc" secondAttribute="trailing" id="XPx-4c-9O0" />
+                            <constraint firstItem="Qsa-4Q-cOP" firstAttribute="trailing" secondItem="j41-17-CnR" secondAttribute="trailing" id="cmg-RL-xep" />
+                            <constraint firstItem="jvx-yU-TnC" firstAttribute="centerX" secondItem="Qsa-4Q-cOP" secondAttribute="centerX" id="fa6-9D-pLx" />
+                            <constraint firstItem="Qqu-n0-gb0" firstAttribute="top" secondItem="j41-17-CnR" secondAttribute="bottom" constant="8" id="gUa-bb-hTO" />
+                            <constraint firstItem="Qsa-4Q-cOP" firstAttribute="trailing" secondItem="dgc-Ew-J6v" secondAttribute="trailing" constant="20" id="uL5-48-229" />
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Расписание" image="Календарь" selectedImage="Календарь" id="sjf-Rw-6gC" />
+                    <navigationItem key="navigationItem" id="jrM-iv-vvH" />
+                    <connections>
+                        <outlet property="FILabel" destination="O34-qF-nw5" id="J9F-tw-kUg" />
+                        <outlet property="activityIndicator" destination="fWt-lj-ECi" id="apG-dx-4OD" />
+                        <outlet property="activityIndicatorCalendar" destination="jvx-yU-TnC" id="hbG-1v-1Jz" />
+                        <outlet property="monthHeaderView" destination="j41-17-CnR" id="vKS-uE-4rn" />
+                        <outlet property="refresher" destination="0xp-9Q-SmL" id="NLr-fR-sSy" />
+                        <outlet property="weekDaysView" destination="Qqu-n0-gb0" id="Osm-pF-df2" />
+                        <segue destination="TXK-Ik-0tJ" kind="presentation" identifier="selectedDayTraining" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="QWr-uY-CSX" />
+                        <segue destination="agZ-en-3Nh" kind="presentation" identifier="todayTraining" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="W4o-tI-iR7" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7Ql-wM-x17" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2989.8550724637685" y="-726.5625" />
+        </scene>
+        <scene sceneID="Kme-Ck-lgf">
+            <objects>
+                <viewController id="bOq-st-8IC" storyboardIdentifier="TrainingListScreen" customClass="TrainingListViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zZW-rp-uJC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="703" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="TGc-HC-Hux">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="703" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="trainingCell" rowHeight="102" id="RM7-mP-ecq" customClass="TrainingTableViewCell" customModule="ZdravSouz" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="28" width="414" height="102" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="RM7-mP-ecq" id="CsZ-rb-bbD">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="102" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <view clipsSubviews="YES" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="o32-NW-A3h" customClass="CardView" customModule="ZdravSouz" customModuleProvider="target">
+                                                    <rect key="frame" x="0.0" y="0.0" width="414" height="103" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="103" id="WFt-3t-KSy" />
+                                                    </constraints>
+                                                </view>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Мужчина" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="AMh-3O-MpU" adjustsFontForContentSizeCategory="YES">
+                                                    <rect key="frame" x="47" y="18" width="168" height="49" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="49" id="Ht1-v4-6FR" />
+                                                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="168" id="n2Z-YS-ZfB" />
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Дата рождения:" lineBreakMode="clip" numberOfLines="0" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="uar-ie-1yq" adjustsFontForContentSizeCategory="YES">
+                                                    <rect key="frame" x="250" y="5" width="92" height="77" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="77" id="hdV-QF-Xkd" />
+                                                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="92" id="lsK-GL-ENj" />
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="16" />
+                                                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BXr-YN-8t7">
+                                                    <rect key="frame" x="350" y="15" width="25" height="25" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="25" id="SX8-Kw-ciA" />
+                                                        <constraint firstAttribute="width" constant="25" id="yhS-Pc-WWF" />
+                                                    </constraints>
+                                                    <state key="normal" />
+                                                </button>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="o32-NW-A3h" firstAttribute="centerX" secondItem="CsZ-rb-bbD" secondAttribute="centerX" id="0x4-Ut-Eca" />
+                                                <constraint firstItem="o32-NW-A3h" firstAttribute="top" secondItem="CsZ-rb-bbD" secondAttribute="top" id="5PH-wf-h2n" />
+                                                <constraint firstItem="uar-ie-1yq" firstAttribute="top" secondItem="CsZ-rb-bbD" secondAttribute="top" constant="5" id="9OC-u5-2qx" />
+                                                <constraint firstItem="uar-ie-1yq" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="AMh-3O-MpU" secondAttribute="trailing" constant="8" id="O4h-HX-NGe" />
+                                                <constraint firstAttribute="bottom" secondItem="uar-ie-1yq" secondAttribute="bottom" constant="20" id="OFI-US-DgK" />
+                                                <constraint firstItem="o32-NW-A3h" firstAttribute="leading" secondItem="CsZ-rb-bbD" secondAttribute="leading" id="SsK-8o-WeM" />
+                                                <constraint firstItem="BXr-YN-8t7" firstAttribute="leading" secondItem="uar-ie-1yq" secondAttribute="trailing" constant="8" id="Zti-bR-eXU" />
+                                                <constraint firstItem="BXr-YN-8t7" firstAttribute="top" secondItem="CsZ-rb-bbD" secondAttribute="top" constant="15" id="dCk-3D-meN" />
+                                                <constraint firstAttribute="trailing" secondItem="o32-NW-A3h" secondAttribute="trailing" id="jdk-fi-9Fq" />
+                                                <constraint firstItem="AMh-3O-MpU" firstAttribute="leading" secondItem="CsZ-rb-bbD" secondAttribute="leading" constant="47" id="n77-7Z-Ezs" />
+                                                <constraint firstItem="AMh-3O-MpU" firstAttribute="top" secondItem="CsZ-rb-bbD" secondAttribute="top" constant="18" id="oSy-J9-yeM" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="uar-ie-1yq" secondAttribute="trailing" constant="72" id="kPI-DV-wVb" />
+                                        </constraints>
+                                        <connections>
+                                            <outlet property="background" destination="o32-NW-A3h" id="cjB-FZ-lBz" />
+                                            <outlet property="info" destination="uar-ie-1yq" id="jJY-Si-t2t" />
+                                            <outlet property="inform_full" destination="BXr-YN-8t7" id="ATp-6m-t2S" />
+                                            <outlet property="name" destination="AMh-3O-MpU" id="UEg-R8-WaK" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="K5X-Ww-9F2" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="TGc-HC-Hux" secondAttribute="trailing" id="07e-lv-cUk" />
+                            <constraint firstItem="TGc-HC-Hux" firstAttribute="top" secondItem="zZW-rp-uJC" secondAttribute="top" id="DBN-5S-3qH" />
+                            <constraint firstItem="TGc-HC-Hux" firstAttribute="leading" secondItem="zZW-rp-uJC" secondAttribute="leading" id="Gth-CV-qSf" />
+                            <constraint firstAttribute="bottom" secondItem="TGc-HC-Hux" secondAttribute="bottom" id="kEa-dj-bRV" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="TGc-HC-Hux" id="udy-sT-ZMk" />
+                        <segue destination="TEt-K8-iMH" kind="presentation" identifier="exerciseInstructions" id="ni7-K4-tLa" />
+                        <segue destination="D5h-uk-pCg" kind="presentation" identifier="trainingDetails" id="x6Z-in-Ota" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Vqt-MI-PYV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="5668.115942028986" y="1104.2410714285713" />
+        </scene>
+        <scene sceneID="oMj-x8-gLI">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="TEt-K8-iMH" customClass="trainingInstructionViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="ExerciseInstructions">
+                    <view key="view" contentMode="scaleToFill" id="DNY-PN-VXX">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="703" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WQ6-vA-ifl">
+                                <rect key="frame" x="0.0" y="44" width="414" height="44" />
+                                <items>
+                                    <navigationItem title="Информация об упражнении" id="b4Q-kg-RWt">
+                                        <barButtonItem key="leftBarButtonItem" title="Назад" id="sS5-9V-eJh">
+                                            <connections>
+                                                <action selector="backButton:" destination="TEt-K8-iMH" id="Kbz-Ri-IIj" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Имя упражнения" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="N3V-qU-bWb" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="20" y="88" width="223" height="49" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="187" id="2Fd-KU-rMM" />
+                                    <constraint firstAttribute="height" constant="49" id="M4z-ks-igb" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="pEG-o2-4dP">
+                                <rect key="frame" x="20" y="145" width="374" height="224" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="224" id="nwF-Gh-RbA" />
+                                </constraints>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="T5f-Pp-OTl" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="20" y="434" width="374" height="249" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda. Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda. Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                                <color key="textColor" systemColor="labelColor" />
+                                <fontDescription key="fontDescription" name="Avenir-Medium" family="Avenir" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences" />
+                            </textView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="8uI-5o-9JY">
+                                <rect key="frame" x="146" y="102" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="lgj-vl-5dh" />
+                                    <constraint firstAttribute="width" constant="20" id="way-iF-Pad" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="4E7-f6-njh">
+                                <rect key="frame" x="197" y="247" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="brr-5U-9py" />
+                                    <constraint firstAttribute="width" constant="20" id="hEp-Hi-NNY" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="ebS-sH-rfg">
+                                <rect key="frame" x="197" y="584" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="Bri-9C-qsf" />
+                                    <constraint firstAttribute="height" constant="20" id="d0C-iS-tVm" />
+                                </constraints>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vtC-V3-Xqp" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="8uI-5o-9JY" firstAttribute="leading" secondItem="vtC-V3-Xqp" secondAttribute="leading" constant="146" id="11R-NN-cVc" />
+                            <constraint firstItem="8uI-5o-9JY" firstAttribute="top" secondItem="WQ6-vA-ifl" secondAttribute="bottom" constant="14" id="9kt-n6-dUf" />
+                            <constraint firstItem="vtC-V3-Xqp" firstAttribute="bottom" secondItem="T5f-Pp-OTl" secondAttribute="bottom" constant="20" id="BwE-LS-67N" />
+                            <constraint firstItem="WQ6-vA-ifl" firstAttribute="leading" secondItem="vtC-V3-Xqp" secondAttribute="leading" id="CTv-tb-FRV" />
+                            <constraint firstItem="vtC-V3-Xqp" firstAttribute="trailing" secondItem="WQ6-vA-ifl" secondAttribute="trailing" id="CgY-wx-IxM" />
+                            <constraint firstItem="WQ6-vA-ifl" firstAttribute="top" secondItem="vtC-V3-Xqp" secondAttribute="top" id="CkM-26-hVE" />
+                            <constraint firstItem="vtC-V3-Xqp" firstAttribute="trailing" secondItem="pEG-o2-4dP" secondAttribute="trailing" constant="20" id="LSz-cr-1gc" />
+                            <constraint firstItem="4E7-f6-njh" firstAttribute="top" secondItem="N3V-qU-bWb" secondAttribute="bottom" constant="110" id="NRS-LV-lGo" />
+                            <constraint firstItem="pEG-o2-4dP" firstAttribute="top" secondItem="N3V-qU-bWb" secondAttribute="bottom" constant="8" id="SxP-gp-rcK" />
+                            <constraint firstItem="pEG-o2-4dP" firstAttribute="leading" secondItem="vtC-V3-Xqp" secondAttribute="leading" constant="20" id="TW4-nB-VF2" />
+                            <constraint firstItem="N3V-qU-bWb" firstAttribute="top" secondItem="WQ6-vA-ifl" secondAttribute="bottom" id="VaM-TU-Arz" />
+                            <constraint firstItem="vtC-V3-Xqp" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="N3V-qU-bWb" secondAttribute="trailing" symbolic="YES" id="b0y-4B-3zC" />
+                            <constraint firstItem="vtC-V3-Xqp" firstAttribute="trailing" secondItem="T5f-Pp-OTl" secondAttribute="trailing" constant="20" id="gM5-W8-NiE" />
+                            <constraint firstItem="T5f-Pp-OTl" firstAttribute="leading" secondItem="vtC-V3-Xqp" secondAttribute="leading" constant="20" id="k0c-Ap-vaQ" />
+                            <constraint firstItem="ebS-sH-rfg" firstAttribute="centerX" secondItem="vtC-V3-Xqp" secondAttribute="centerX" id="pOq-Jz-7Fd" />
+                            <constraint firstItem="4E7-f6-njh" firstAttribute="centerX" secondItem="pEG-o2-4dP" secondAttribute="centerX" id="pXk-g9-KOb" />
+                            <constraint firstItem="N3V-qU-bWb" firstAttribute="leading" secondItem="vtC-V3-Xqp" secondAttribute="leading" constant="20" id="tUB-Z9-11Z" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="commentActivityIndicator" destination="ebS-sH-rfg" id="rYY-6E-MaR" />
+                        <outlet property="imageActivityIndicator" destination="4E7-f6-njh" id="OpN-tm-ZBP" />
+                        <outlet property="imageupr" destination="pEG-o2-4dP" id="Q3E-kJ-3M9" />
+                        <outlet property="name" destination="N3V-qU-bWb" id="AIh-wN-hV1" />
+                        <outlet property="nameActivityIndicator" destination="8uI-5o-9JY" id="EbP-r6-K0w" />
+                        <outlet property="opis" destination="T5f-Pp-OTl" id="5mx-Qt-kzg" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pjO-qq-bHB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="6515.9420289855079" y="1105.2455357142856" />
+        </scene>
+        <scene sceneID="e9c-PQ-ePa">
+            <objects>
+                <viewController storyboardIdentifier="SelectedDayScreen" useStoryboardIdentifierAsRestorationIdentifier="YES" id="TXK-Ik-0tJ" customClass="selecterdDayViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="DLd-zB-PzR">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FUC-g4-6TG">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Список тренировок" id="fQD-aC-28u">
+                                        <barButtonItem key="leftBarButtonItem" title="Назад" id="UdY-gK-MVP">
+                                            <connections>
+                                                <action selector="backButton:" destination="TXK-Ik-0tJ" id="Swu-Mp-Z4Q" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8cl-om-Z3B">
+                                <rect key="frame" x="0.0" y="56" width="414" height="752" />
+                                <connections>
+                                    <segue destination="ON7-5W-h0T" kind="embed" id="cZc-oG-c2X" />
+                                </connections>
+                            </containerView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Dbs-Zo-x4q" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="FUC-g4-6TG" firstAttribute="leading" secondItem="Dbs-Zo-x4q" secondAttribute="leading" id="257-SP-pB6" />
+                            <constraint firstItem="8cl-om-Z3B" firstAttribute="leading" secondItem="Dbs-Zo-x4q" secondAttribute="leading" id="7mR-1o-BaM" />
+                            <constraint firstItem="FUC-g4-6TG" firstAttribute="top" secondItem="Dbs-Zo-x4q" secondAttribute="top" id="9Hx-0F-MhQ" />
+                            <constraint firstItem="8cl-om-Z3B" firstAttribute="bottom" secondItem="Dbs-Zo-x4q" secondAttribute="bottom" id="V9A-Ji-0Oc" />
+                            <constraint firstItem="8cl-om-Z3B" firstAttribute="top" secondItem="FUC-g4-6TG" secondAttribute="bottom" id="h6U-oA-361" />
+                            <constraint firstItem="8cl-om-Z3B" firstAttribute="trailing" secondItem="Dbs-Zo-x4q" secondAttribute="trailing" id="hhG-pB-Llu" />
+                            <constraint firstItem="Dbs-Zo-x4q" firstAttribute="trailing" secondItem="FUC-g4-6TG" secondAttribute="trailing" id="rRA-N7-ak0" />
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Расписание" image="Календарь" selectedImage="Календарь" id="aZR-Ro-5rb">
+                        <color key="badgeColor" systemColor="systemRedColor" />
+                    </tabBarItem>
+                    <navigationItem key="navigationItem" id="N8G-di-WT6" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="p9h-fZ-t4H" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2184" y="-1448" />
+        </scene>
+        <scene sceneID="cxy-kb-9Pw">
+            <objects>
+                <viewController id="ON7-5W-h0T" storyboardIdentifier="CalendarTrainingListScreen" customClass="TrainingListViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="QwP-Sa-8uC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="752" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="5jK-bs-U8o">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="752" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="trainingCell" rowHeight="102" id="gkY-Pd-jzB" customClass="TrainingTableViewCell" customModule="ZdravSouz" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="28" width="414" height="102" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="gkY-Pd-jzB" id="erI-Sr-waG">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="102" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <view clipsSubviews="YES" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="auK-I8-glc" customClass="CardView" customModule="ZdravSouz" customModuleProvider="target">
+                                                    <rect key="frame" x="0.0" y="0.0" width="414" height="103" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="103" id="rhn-7M-hBY" />
+                                                    </constraints>
+                                                </view>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Мужчина" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="5Uv-hR-czG" adjustsFontForContentSizeCategory="YES">
+                                                    <rect key="frame" x="39" y="18" width="159" height="49" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="49" id="EZI-EC-1GA" />
+                                                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="159" id="tZ4-mY-5Lz" />
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Дата рождения:" lineBreakMode="clip" numberOfLines="0" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="Avg-hl-UeC" adjustsFontForContentSizeCategory="YES">
+                                                    <rect key="frame" x="206" y="5" width="125" height="77" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="125" id="G7Z-Nd-jDY" />
+                                                        <constraint firstAttribute="height" constant="77" id="HbJ-xQ-fbP" />
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="16" />
+                                                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="px2-Dy-qH2">
+                                                    <rect key="frame" x="339" y="15" width="25" height="25" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="25" id="epk-T8-4nm" />
+                                                        <constraint firstAttribute="height" constant="25" id="ivb-im-pli" />
+                                                    </constraints>
+                                                    <state key="normal" />
+                                                </button>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="Avg-hl-UeC" firstAttribute="top" secondItem="erI-Sr-waG" secondAttribute="top" constant="5" id="INo-NL-c4D" />
+                                                <constraint firstAttribute="bottom" secondItem="Avg-hl-UeC" secondAttribute="bottom" constant="20" id="O8V-yq-FeA" />
+                                                <constraint firstItem="5Uv-hR-czG" firstAttribute="leading" secondItem="erI-Sr-waG" secondAttribute="leading" constant="39" id="Zz7-nS-avc" />
+                                                <constraint firstItem="auK-I8-glc" firstAttribute="centerX" secondItem="erI-Sr-waG" secondAttribute="centerX" id="cs4-en-J1Y" />
+                                                <constraint firstItem="5Uv-hR-czG" firstAttribute="top" secondItem="erI-Sr-waG" secondAttribute="top" constant="18" id="gNX-YG-J87" />
+                                                <constraint firstItem="auK-I8-glc" firstAttribute="leading" secondItem="erI-Sr-waG" secondAttribute="leading" id="kCb-IT-wvB" />
+                                                <constraint firstItem="Avg-hl-UeC" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="5Uv-hR-czG" secondAttribute="trailing" constant="8" id="oxo-CQ-WZl" />
+                                                <constraint firstItem="px2-Dy-qH2" firstAttribute="leading" secondItem="Avg-hl-UeC" secondAttribute="trailing" constant="8" id="qzz-jy-hMX" />
+                                                <constraint firstItem="px2-Dy-qH2" firstAttribute="top" secondItem="erI-Sr-waG" secondAttribute="top" constant="15" id="sts-tT-qfP" />
+                                                <constraint firstAttribute="trailing" secondItem="auK-I8-glc" secondAttribute="trailing" id="uxJ-BT-wyi" />
+                                                <constraint firstItem="auK-I8-glc" firstAttribute="top" secondItem="erI-Sr-waG" secondAttribute="top" id="yap-8X-JTZ" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="Avg-hl-UeC" secondAttribute="trailing" constant="83" id="3Jh-DE-Nl0" />
+                                        </constraints>
+                                        <connections>
+                                            <outlet property="background" destination="auK-I8-glc" id="zto-nS-HsI" />
+                                            <outlet property="info" destination="Avg-hl-UeC" id="VUg-vA-ZAx" />
+                                            <outlet property="inform_full" destination="px2-Dy-qH2" id="E0o-vR-EKr" />
+                                            <outlet property="name" destination="5Uv-hR-czG" id="lDG-gb-7FX" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="hE4-hY-8mG" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="5jK-bs-U8o" firstAttribute="leading" secondItem="QwP-Sa-8uC" secondAttribute="leading" id="AuB-Hh-zoZ" />
+                            <constraint firstAttribute="bottom" secondItem="5jK-bs-U8o" secondAttribute="bottom" id="DTz-eJ-Gi5" />
+                            <constraint firstAttribute="trailing" secondItem="5jK-bs-U8o" secondAttribute="trailing" id="IYI-PH-K6b" />
+                            <constraint firstItem="5jK-bs-U8o" firstAttribute="top" secondItem="QwP-Sa-8uC" secondAttribute="top" id="kD3-87-hls" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="5jK-bs-U8o" id="4TV-fN-NsN" />
+                        <segue destination="vuI-d0-yzf" kind="presentation" identifier="exerciseInstructions" id="fce-RN-UoH" />
+                        <segue destination="D5h-uk-pCg" kind="presentation" identifier="trainingDetails" id="mvc-dD-ay1" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HY5-Yz-wHI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2950.7246376811595" y="-1449.7767857142856" />
+        </scene>
+        <scene sceneID="8I7-xt-wig">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="D5h-uk-pCg" customClass="trainingFullViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="TrainingDetails">
+                    <view key="view" contentMode="scaleToFill" id="TYh-ML-iGN">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="703" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1GK-Uu-RG8">
+                                <rect key="frame" x="0.0" y="44" width="414" height="44" />
+                                <items>
+                                    <navigationItem title="Упражнение" id="IEL-Hx-P5D">
+                                        <barButtonItem key="leftBarButtonItem" title="Назад" id="bqG-9c-dKQ">
+                                            <connections>
+                                                <action selector="backButton:" destination="D5h-uk-pCg" id="fyL-02-zVP" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Мужчина" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="wOG-Ix-nBk" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="54" y="207" width="179" height="49" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="179" id="m56-Lt-9f7" />
+                                    <constraint firstAttribute="height" constant="49" id="zzG-fv-wHf" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Дата рождения:" lineBreakMode="clip" numberOfLines="0" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="ayW-vo-QCd" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="241" y="194" width="140" height="79" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="140" id="Bpj-rW-qgs" />
+                                    <constraint firstAttribute="height" constant="79" id="D3v-Zo-n6J" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="16" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1rS-zV-KIg" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="621" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="267" id="X04-a4-hr0" />
+                                    <constraint firstAttribute="height" constant="62" id="zXr-8z-l8O" />
+                                </constraints>
+                                <connections>
+                                    <action selector="saveButton:" destination="D5h-uk-pCg" eventType="touchUpInside" id="B00-Qg-2JA" />
+                                </connections>
+                                <state key="normal" title="Сохранить" />
+                            </button>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="4sk-xi-6JN" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="54" y="357" width="304" height="86" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="86" id="7tH-v7-2V6" />
+                                </constraints>
+                                <color key="textColor" systemColor="labelColor" />
+                                <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences" enablesReturnKeyAutomatically="YES" />
+                            </textView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="PsB-jh-fAE">
+                                <rect key="frame" x="320" y="99" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="CHC-2x-USe" />
+                                    <constraint firstAttribute="height" constant="20" id="aHj-ZC-8kg" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="h2b-u4-oeT">
+                                <rect key="frame" x="96" y="223" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="l3r-dH-tkK" />
+                                    <constraint firstAttribute="height" constant="20" id="ml2-aI-3PK" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="ZNO-JL-hXh">
+                                <rect key="frame" x="297" y="223" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="EeD-FM-lG6" />
+                                    <constraint firstAttribute="height" constant="20" id="ahD-0C-fEL" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Тренер" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="Zfs-Nn-8N1" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="227" y="88" width="187" height="43" />
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="17" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="YLW-SE-qKW" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="h2b-u4-oeT" firstAttribute="leading" secondItem="YLW-SE-qKW" secondAttribute="leading" constant="96" id="0Hi-N9-OFi" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="trailing" secondItem="1GK-Uu-RG8" secondAttribute="trailing" id="Bjr-OL-gDw" />
+                            <constraint firstItem="4sk-xi-6JN" firstAttribute="leading" secondItem="YLW-SE-qKW" secondAttribute="leading" constant="54" id="Gc7-Sl-pIY" />
+                            <constraint firstItem="ZNO-JL-hXh" firstAttribute="top" secondItem="YLW-SE-qKW" secondAttribute="top" constant="179" id="IzB-1E-CsL" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="trailing" secondItem="ayW-vo-QCd" secondAttribute="trailing" constant="33" id="UoV-LH-5EV" />
+                            <constraint firstItem="1GK-Uu-RG8" firstAttribute="top" secondItem="YLW-SE-qKW" secondAttribute="top" id="Y4Z-tX-1WO" />
+                            <constraint firstItem="1rS-zV-KIg" firstAttribute="centerX" secondItem="YLW-SE-qKW" secondAttribute="centerX" id="b1Z-Bb-xp8" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="trailing" secondItem="4sk-xi-6JN" secondAttribute="trailing" constant="56" id="dKI-50-RXm" />
+                            <constraint firstItem="h2b-u4-oeT" firstAttribute="top" secondItem="YLW-SE-qKW" secondAttribute="top" constant="179" id="doZ-Nh-b41" />
+                            <constraint firstItem="wOG-Ix-nBk" firstAttribute="leading" secondItem="YLW-SE-qKW" secondAttribute="leading" constant="54" id="iGk-cx-ntC" />
+                            <constraint firstItem="PsB-jh-fAE" firstAttribute="top" secondItem="YLW-SE-qKW" secondAttribute="top" constant="55" id="l5p-AC-e56" />
+                            <constraint firstItem="1GK-Uu-RG8" firstAttribute="leading" secondItem="YLW-SE-qKW" secondAttribute="leading" id="lKX-cV-Tmf" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="bottom" secondItem="1rS-zV-KIg" secondAttribute="bottom" constant="20" id="lky-2d-8Dr" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="trailing" secondItem="PsB-jh-fAE" secondAttribute="trailing" constant="74" id="nJP-Gk-o5i" />
+                            <constraint firstItem="ayW-vo-QCd" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="wOG-Ix-nBk" secondAttribute="trailing" constant="8" id="qis-hW-qM6" />
+                            <constraint firstItem="YLW-SE-qKW" firstAttribute="trailing" secondItem="ZNO-JL-hXh" secondAttribute="trailing" constant="97" id="t62-2M-qea" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="comment" destination="4sk-xi-6JN" id="mAA-A3-46P" />
+                        <outlet property="info" destination="ayW-vo-QCd" id="Frf-PZ-rqS" />
+                        <outlet property="name" destination="wOG-Ix-nBk" id="t8H-9J-6Sa" />
+                        <outlet property="trenActivityIndicator" destination="h2b-u4-oeT" id="aN8-Lj-Gnn" />
+                        <outlet property="trenerActivityIndicator" destination="PsB-jh-fAE" id="TYo-Af-JNo" />
+                        <outlet property="zadanActivityIndicator" destination="ZNO-JL-hXh" id="0PV-da-Ueo" />
+                        <outlet property="saveButtonOutlet" destination="1rS-zV-KIg" id="b02-sv-btn" />
+                        <outlet property="backButtonOutlet" destination="bqG-9c-dKQ" id="b02-bk-btn" />
+                        <outlet property="trainer" destination="Zfs-Nn-8N1" id="u03-trainer-outlet" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bDH-Bn-PIX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="5667.7734375" y="1714.7877013177158" />
+        </scene>
+        <scene sceneID="2Yl-pY-LqR">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="vuI-d0-yzf" customClass="trainingInstructionViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="ExerciseInstructionsCalendar">
+                    <view key="view" contentMode="scaleToFill" id="rpj-w1-Utr">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="752" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="l5x-Xj-24S">
+                                <rect key="frame" x="0.0" y="44" width="414" height="44" />
+                                <items>
+                                    <navigationItem title="Информация об упражнении" id="Jrc-pE-Zvp">
+                                        <barButtonItem key="leftBarButtonItem" title="Назад" id="Ryg-J5-X05">
+                                            <connections>
+                                                <action selector="backButton:" destination="vuI-d0-yzf" id="SUN-Fy-wkB" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" verticalHuggingPriority="251" text="Имя упражнения" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="Bix-E0-xTo" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="20" y="88" width="223" height="49" />
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="187" id="YSz-65-Dw8" />
+                                    <constraint firstAttribute="height" constant="49" id="r0O-uT-O9L" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="28" />
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="b8A-5y-Sns">
+                                <rect key="frame" x="20" y="145" width="374" height="224" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="224" id="0Gc-f7-FSa" />
+                                </constraints>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="p9K-wq-JpB" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="20" y="434" width="374" height="298" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda. Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda. Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
+                                <color key="textColor" systemColor="labelColor" />
+                                <fontDescription key="fontDescription" name="Avenir-Medium" family="Avenir" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences" />
+                            </textView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="nvq-RW-Cff">
+                                <rect key="frame" x="146" y="102" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="FWD-H6-PbS" />
+                                    <constraint firstAttribute="width" constant="20" id="POf-KM-My2" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="9nj-WC-Z2n">
+                                <rect key="frame" x="197" y="247" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="AMd-LN-6Qg" />
+                                    <constraint firstAttribute="height" constant="20" id="oel-CL-RIC" />
+                                </constraints>
+                            </activityIndicatorView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="OR6-kj-dsK">
+                                <rect key="frame" x="197" y="584" width="20" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="Ccz-Dl-kAd" />
+                                    <constraint firstAttribute="height" constant="20" id="pon-E2-kO3" />
+                                </constraints>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="BVe-Jz-hNK" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="BVe-Jz-hNK" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="Bix-E0-xTo" secondAttribute="trailing" symbolic="YES" id="3me-wM-U7A" />
+                            <constraint firstItem="9nj-WC-Z2n" firstAttribute="centerX" secondItem="b8A-5y-Sns" secondAttribute="centerX" id="7xS-BV-F9r" />
+                            <constraint firstItem="OR6-kj-dsK" firstAttribute="centerX" secondItem="BVe-Jz-hNK" secondAttribute="centerX" id="A8U-cw-IZe" />
+                            <constraint firstItem="Bix-E0-xTo" firstAttribute="leading" secondItem="BVe-Jz-hNK" secondAttribute="leading" constant="20" id="Fss-Jh-jGi" />
+                            <constraint firstItem="nvq-RW-Cff" firstAttribute="top" secondItem="l5x-Xj-24S" secondAttribute="bottom" constant="14" id="J59-BZ-ovy" />
+                            <constraint firstItem="b8A-5y-Sns" firstAttribute="top" secondItem="Bix-E0-xTo" secondAttribute="bottom" constant="8" id="KyT-Ro-kg3" />
+                            <constraint firstItem="BVe-Jz-hNK" firstAttribute="bottom" secondItem="p9K-wq-JpB" secondAttribute="bottom" constant="20" id="MVo-Dv-zca" />
+                            <constraint firstItem="nvq-RW-Cff" firstAttribute="leading" secondItem="BVe-Jz-hNK" secondAttribute="leading" constant="146" id="QT9-JA-lT6" />
+                            <constraint firstItem="Bix-E0-xTo" firstAttribute="top" secondItem="l5x-Xj-24S" secondAttribute="bottom" id="SYe-4b-l6Z" />
+                            <constraint firstItem="9nj-WC-Z2n" firstAttribute="top" secondItem="Bix-E0-xTo" secondAttribute="bottom" constant="110" id="TMG-QN-cAR" />
+                            <constraint firstItem="BVe-Jz-hNK" firstAttribute="trailing" secondItem="p9K-wq-JpB" secondAttribute="trailing" constant="20" id="TWc-mO-2J1" />
+                            <constraint firstItem="l5x-Xj-24S" firstAttribute="top" secondItem="BVe-Jz-hNK" secondAttribute="top" id="YsO-av-5eL" />
+                            <constraint firstItem="BVe-Jz-hNK" firstAttribute="trailing" secondItem="l5x-Xj-24S" secondAttribute="trailing" id="ZI8-Jb-hjv" />
+                            <constraint firstItem="b8A-5y-Sns" firstAttribute="leading" secondItem="BVe-Jz-hNK" secondAttribute="leading" constant="20" id="aYy-ZA-V1h" />
+                            <constraint firstItem="l5x-Xj-24S" firstAttribute="leading" secondItem="BVe-Jz-hNK" secondAttribute="leading" id="c3k-G9-wjz" />
+                            <constraint firstItem="BVe-Jz-hNK" firstAttribute="trailing" secondItem="b8A-5y-Sns" secondAttribute="trailing" constant="20" id="lZb-QG-xOQ" />
+                            <constraint firstItem="p9K-wq-JpB" firstAttribute="leading" secondItem="BVe-Jz-hNK" secondAttribute="leading" constant="20" id="p21-33-Rpz" />
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="commentActivityIndicator" destination="OR6-kj-dsK" id="ieX-kP-mO8" />
+                        <outlet property="imageActivityIndicator" destination="9nj-WC-Z2n" id="Srd-NC-u6r" />
+                        <outlet property="imageupr" destination="b8A-5y-Sns" id="2WY-FM-BbK" />
+                        <outlet property="name" destination="Bix-E0-xTo" id="Y7i-WH-oeS" />
+                        <outlet property="nameActivityIndicator" destination="nvq-RW-Cff" id="nJZ-P8-2lC" />
+                        <outlet property="opis" destination="p9K-wq-JpB" id="p8o-L3-waY" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aZU-b8-K2S" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="3817" y="-1448" />
+        </scene>
+        <scene sceneID="Bqj-nY-wqZ">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="aCR-up-rbW" customClass="RedactProfileViewController" customModule="ZdravSouz" customModuleProvider="target" sceneMemberID="viewController" storyboardIdentifier="ProfileEditor">
+                    <view key="view" contentMode="scaleToFill" id="Jyx-qP-Tl2" customClass="ProfileFormView" customModule="ZdravSouz" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="842" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="ФИО" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="lRe-35-y2J" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="65" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="7OM-bD-wJd" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="name" />
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VdS-R6-U6T" customClass="PrimaryButton" customModule="ZdravSouz" customModuleProvider="target" buttonType="custom">
+                                <rect key="frame" x="73.666666666666686" y="718" width="267" height="62" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="62" id="984-vt-TVa" />
+                                    <constraint firstAttribute="width" constant="267" id="C9x-J7-juX" />
+                                </constraints>
+                                <connections>
+                                    <action selector="registerButtonAction:" destination="aCR-up-rbW" eventType="touchUpInside" id="lHZ-vL-saK" />
+                                </connections>
+                                <state key="normal" title="Сохранить" />
+                            </button>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="y18-Hb-fii">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="56" />
+                                <items>
+                                    <navigationItem title="Редактировать профиль" id="cb2-Lv-cXm">
+                                        <barButtonItem key="leftBarButtonItem" id="97J-51-qOo" title="Назад">
+                                            <connections>
+                                                <action selector="backButton:" destination="aCR-up-rbW" id="ELB-LL-EhW" />
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Дата рождения" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="MNm-JQ-uCK" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="134" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="HXg-UU-f4L" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="E-mail" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="oRW-ri-dgS" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="203" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="uNc-gL-9gX" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" textContentType="email" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Мое здоровье" minimumFontSize="25" translatesAutoresizingMaskIntoConstraints="NO" id="zPf-Nb-tpW" customClass="StyledTextField" customModule="ZdravSouz" customModuleProvider="target" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="73.666666666666686" y="272" width="267" height="54" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="eNJ-CI-PsW" />
+                                </constraints>
+                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="20" />
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" returnKeyType="done" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no" />
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aZd-zb-HOD" adjustsFontForContentSizeCategory="YES">
+                                <rect key="frame" x="182.66666666666666" y="55.999999999999993" width="49" height="27.666666666666664" />
+                                <fontDescription key="fontDescription" name="Avenir-Roman" family="Avenir" pointSize="20" />
+                                <color key="textColor" systemColor="systemRedColor" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZTQ-YU-0n5" customClass="Checkbox" customModule="ZdravSouz" customModuleProvider="target">
+                                <rect key="frame" x="164.33333333333334" y="341" width="30" height="30" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="30" id="iqx-AJ-dw5" />
+                                    <constraint firstAttribute="height" constant="30" id="zYn-9d-ALp" />
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="I3L-1d-mhy" customClass="Checkbox" customModule="ZdravSouz" customModuleProvider="target">
+                                <rect key="frame" x="310.66666666666669" y="341" width="30" height="30" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="EJz-ar-7gq" />
+                                    <constraint firstAttribute="width" constant="30" id="fIF-OQ-0aW" />
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FJi-Ui-82B" />
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                        <constraints>
+                            <constraint firstItem="y18-Hb-fii" firstAttribute="top" secondItem="FJi-Ui-82B" secondAttribute="top" id="4YV-ZP-JUe" />
+                            <constraint firstItem="zPf-Nb-tpW" firstAttribute="top" secondItem="oRW-ri-dgS" secondAttribute="bottom" constant="15" id="6jd-ui-gd7" />
+                            <constraint firstItem="zPf-Nb-tpW" firstAttribute="leading" secondItem="VdS-R6-U6T" secondAttribute="leading" id="9u2-qz-6nj" />
+                            <constraint firstItem="aZd-zb-HOD" firstAttribute="centerX" secondItem="y18-Hb-fii" secondAttribute="centerX" id="G4l-St-8vh" />
+                            <constraint firstItem="FJi-Ui-82B" firstAttribute="bottom" secondItem="VdS-R6-U6T" secondAttribute="bottom" constant="28" id="JFU-hM-yeF" />
+                            <constraint firstItem="zPf-Nb-tpW" firstAttribute="trailing" secondItem="VdS-R6-U6T" secondAttribute="trailing" id="KIJ-DM-PqF" />
+                            <constraint firstItem="MNm-JQ-uCK" firstAttribute="leading" secondItem="VdS-R6-U6T" secondAttribute="leading" id="LdK-Sw-Ku4" />
+                            <constraint firstItem="MNm-JQ-uCK" firstAttribute="trailing" secondItem="VdS-R6-U6T" secondAttribute="trailing" id="Pcp-60-wv0" />
+                            <constraint firstItem="y18-Hb-fii" firstAttribute="trailing" secondItem="FJi-Ui-82B" secondAttribute="trailing" id="TKg-Od-GCh" />
+                            <constraint firstItem="VdS-R6-U6T" firstAttribute="centerX" secondItem="FJi-Ui-82B" secondAttribute="centerX" id="Yid-lB-yVe" />
+                            <constraint firstItem="oRW-ri-dgS" firstAttribute="top" secondItem="MNm-JQ-uCK" secondAttribute="bottom" constant="15" id="bEf-qo-pGp" />
+                            <constraint firstItem="I3L-1d-mhy" firstAttribute="trailing" secondItem="VdS-R6-U6T" secondAttribute="trailing" id="fN9-Fd-7mn" />
+                            <constraint firstItem="lRe-35-y2J" firstAttribute="leading" secondItem="VdS-R6-U6T" secondAttribute="leading" id="hyo-LT-ZhK" />
+                            <constraint firstItem="oRW-ri-dgS" firstAttribute="leading" secondItem="VdS-R6-U6T" secondAttribute="leading" id="jqa-VO-7hg" />
+                            <constraint firstItem="MNm-JQ-uCK" firstAttribute="top" secondItem="lRe-35-y2J" secondAttribute="bottom" constant="15" id="nk5-I3-PT6" />
+                            <constraint firstItem="y18-Hb-fii" firstAttribute="leading" secondItem="FJi-Ui-82B" secondAttribute="leading" id="qhG-kN-9XW" />
+                            <constraint firstItem="aZd-zb-HOD" firstAttribute="top" secondItem="y18-Hb-fii" secondAttribute="bottom" id="tAd-JV-Y94" />
+                            <constraint firstItem="oRW-ri-dgS" firstAttribute="trailing" secondItem="VdS-R6-U6T" secondAttribute="trailing" id="z76-fe-vOW" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="S2P-F3-6BT" />
+                    <modalPageSheetSimulatedSizeMetrics key="simulatedDestinationMetrics" />
+                    <connections>
+                        <outlet property="backButtonOutlet" destination="97J-51-qOo" id="YdT-pr-Ve1" />
+                        <outlet property="dateTextField" destination="MNm-JQ-uCK" id="AzA-Hq-DjE" />
+                        <outlet property="emailTextField" destination="oRW-ri-dgS" id="xb2-r3-i2D" />
+                        <outlet property="heathTextField" destination="zPf-Nb-tpW" id="KWw-mU-Fqi" />
+                        <outlet property="lastNameTextField" destination="lRe-35-y2J" id="Fh1-Oy-66E" />
+                        <outlet property="muschina" destination="ZTQ-YU-0n5" id="wUM-tk-ilF" />
+                        <outlet property="registerButtonOutlet" destination="VdS-R6-U6T" id="H4Z-sQ-wFa" />
+                        <outlet property="warningLabel" destination="aZd-zb-HOD" id="mbw-uU-wAF" />
+                        <outlet property="zhenshina" destination="I3L-1d-mhy" id="IQd-b3-cNK" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9lk-38-HuO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2067" y="1106" />
+        </scene>
+    </scenes>
+    <resources>
+        <image name="INST" width="170.66667175292969" height="170.66667175292969" />
+        <image name="VK" width="170.66667175292969" height="170.66667175292969" />
+        <image name="image 1" width="222" height="221" />
+        <image name="radio" width="170.66667175292969" height="170.66667175292969" />
+        <image name="smallImage" width="184" height="102" />
+        <image name="Кабинет" width="37" height="37" />
+        <image name="Календарь" width="30" height="30" />
+        <image name="Профиль" width="30" height="30" />
+        <image name="Тренировки" width="30" height="30" />
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+        </systemColor>
+    </resources>
+</document>

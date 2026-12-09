@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Bsn-4i-faP">
+    <device id="retina6_1" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Bliss Pro.ttf">
+            <string>BlissPro</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <scene sceneID="5yH-rp-tdT">
+            <objects>
+                <viewController id="Bsn-4i-faP" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9Rg-ha-OFh">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="G7c-QS-fcT">
+                                <rect key="frame" x="56.5" y="102" width="301" height="302.5" />
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="43" translatesAutoresizingMaskIntoConstraints="NO" id="Unf-Ya-bJY">
+                                        <rect key="frame" x="0.0" y="0.0" width="301" height="302.5" />
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image 1" translatesAutoresizingMaskIntoConstraints="NO" id="w4j-t8-aBm">
+                                                <rect key="frame" x="0.0" y="0.0" width="301" height="221" />
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Движение к Здоровью" textAlignment="center" lineBreakMode="clip" numberOfLines="2" minimumFontSize="5" translatesAutoresizingMaskIntoConstraints="NO" id="KRy-7x-De9">
+                                                <rect key="frame" x="0.0" y="264" width="301" height="38.5" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="X7y-oc-3Rp" />
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="BlissPro" family="Bliss Pro" pointSize="25" />
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="w4j-t8-aBm" firstAttribute="top" secondItem="Unf-Ya-bJY" secondAttribute="top" id="04p-xo-k9g" />
+                                            <constraint firstAttribute="bottom" secondItem="w4j-t8-aBm" secondAttribute="bottom" constant="81.5" id="Bkt-Xa-xxj" />
+                                            <constraint firstAttribute="bottom" secondItem="KRy-7x-De9" secondAttribute="bottom" id="JaI-7j-1s1" />
+                                            <constraint firstItem="KRy-7x-De9" firstAttribute="leading" secondItem="Unf-Ya-bJY" secondAttribute="leading" id="TU8-Xb-GDR" />
+                                            <constraint firstAttribute="trailing" secondItem="KRy-7x-De9" secondAttribute="trailing" id="Wpe-Rh-X2Z" />
+                                            <constraint firstItem="w4j-t8-aBm" firstAttribute="centerX" secondItem="Unf-Ya-bJY" secondAttribute="centerX" id="bvw-dn-yHl" />
+                                            <constraint firstItem="KRy-7x-De9" firstAttribute="top" secondItem="w4j-t8-aBm" secondAttribute="bottom" constant="43" id="rQG-9u-4YD" />
+                                            <constraint firstAttribute="trailing" secondItem="w4j-t8-aBm" secondAttribute="trailing" id="sVT-SG-v2v" />
+                                            <constraint firstItem="KRy-7x-De9" firstAttribute="top" secondItem="Unf-Ya-bJY" secondAttribute="top" constant="264" id="wM7-qe-PHQ" />
+                                            <constraint firstItem="w4j-t8-aBm" firstAttribute="leading" secondItem="Unf-Ya-bJY" secondAttribute="leading" id="xtk-Ga-dcU" />
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="302.5" id="HmO-0e-h4a" />
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor" />
+                        <constraints>
+                            <constraint firstItem="G7c-QS-fcT" firstAttribute="top" secondItem="PBu-ry-91j" secondAttribute="top" constant="58" id="b5M-8e-gsl" />
+                            <constraint firstItem="G7c-QS-fcT" firstAttribute="centerX" secondItem="PBu-ry-91j" secondAttribute="centerX" id="gvC-6m-5HD" />
+                            <constraint firstItem="PBu-ry-91j" firstAttribute="trailing" secondItem="G7c-QS-fcT" secondAttribute="trailing" constant="56.5" id="lYM-tT-9ji" />
+                            <constraint firstItem="G7c-QS-fcT" firstAttribute="leading" secondItem="PBu-ry-91j" secondAttribute="leading" constant="56.5" id="mwp-Uu-FGg" />
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="PBu-ry-91j" />
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="oBl-NH-YWv" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-328" y="273" />
+        </scene>
+    </scenes>
+    <resources>
+        <image name="image 1" width="222" height="221" />
+    </resources>
+</document>
